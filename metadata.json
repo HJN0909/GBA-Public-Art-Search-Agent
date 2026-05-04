@@ -1,0 +1,12 @@
+{
+  "name": "GBA Art-Co-Link AI",
+  "description": "An AI-powered co-creation platform for art and digital ethnography in the Great Bay Area.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "AI Art Generation",
+    "Material Analysis",
+    "Cultural Archiving"
+  ]
+}

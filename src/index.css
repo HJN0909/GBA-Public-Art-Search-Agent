@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Newsreader:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Newsreader", ui-serif, Georgia, serif;
+
+  --color-primary: #162839;
+  --color-secondary: #0060ac;
+  --color-accent: #007AFF;
+  --color-background: #f8f9fa;
+  --color-surface: #ffffff;
+  --color-surface-muted: #edeeef;
+  --color-outline: #c4c6cd;
+
+  --radius-xl: 1.5rem;
+  --radius-2xl: 2rem;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-primary font-sans antialiased;
+  }
+
+  h1, h2, h3, h4 {
+    @apply font-serif;
+  }
+}
+
+.glass-effect {
+  @apply backdrop-blur-xl bg-white/80 border border-white/20;
+}
+
+.nav-glass {
+  @apply backdrop-blur-2xl bg-white/90 border-t border-black/5 shadow-lg;
+}
+
+.card-glass {
+  @apply bg-white/70 backdrop-blur-lg border border-white/50 shadow-sm transition-all duration-300;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.masonry-grid {
+  column-count: 2;
+  column-gap: 16px;
+}
+
+.masonry-item {
+  break-inside: avoid;
+  margin-bottom: 24px;
+}
+
+.scanner-line {
+  background: linear-gradient(to bottom, transparent, rgba(0, 123, 255, 0.8), transparent);
+  box-shadow: 0 0 15px rgba(0, 123, 255, 0.6);
+  animation: scan 3.5s ease-in-out infinite;
+}
+
+@keyframes scan {
+  0%, 100% { top: 10%; }
+  50% { top: 90%; }
+}
+
